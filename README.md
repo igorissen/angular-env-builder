@@ -1,5 +1,7 @@
 # angular-env-builder
 
+> **⚠️ Archived and deprecated.** This repository is archived and read-only, and the npm package `@igorissen/angular-env-builder` is deprecated. Please migrate to [`@ngx-env/builder`](https://www.npmjs.com/package/@ngx-env/builder).
+
 [![Build and test](https://github.com/igorissen/angular-env-builder/actions/workflows/build-and-test.yml/badge.svg)](https://github.com/igorissen/angular-env-builder/actions/workflows/build-and-test.yml)
 
 Custom angular builder to generate "src/environments/environment.ts" file based on your environment variables.
